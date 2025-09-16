@@ -3,7 +3,6 @@ import Navbar from "./components/Navbar";
 
 // Patient Routes
 import PatientRoutes from "./pages/Patients";
-import PatientDetails from "./pages/Patients/PatientDetails";
 
 // Appointment Pages
 import AppointmentList from "./pages/Appointments/AppointmentList";
@@ -35,7 +34,6 @@ function App() {
 
         {/* Patients */}
         <Route path="/patients/*" element={<PatientRoutes />} />
-        <Route path="/patients/:id" element={<PatientDetails />} /> {/* ✅ new route */}
 
         {/* Appointments */}
         <Route path="/appointments/list" element={<AppointmentList />} />
