@@ -1,0 +1,42 @@
+.dashboard {
+    padding: 2rem;
+}
+
+.dashboard h1 {
+    color: #ff4d6d;
+    /* EHR pink theme */
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: #ffe6e9;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    color: #ff1a3c;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    color: #333;
+    font-size: 0.9rem;
+}

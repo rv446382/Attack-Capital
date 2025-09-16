@@ -1,0 +1,149 @@
+.patient-list-container {
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin: 24px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.patient-list-container h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-size: 24px;
+    font-weight: 600;
+    border-left: 4px solid #007bff;
+    padding-left: 12px;
+}
+
+.patient-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.patient-table th,
+.patient-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.patient-table th {
+    background-color: #f8fafc;
+    color: #374151;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.patient-table tr:hover {
+    background-color: #f1f5f9;
+    transition: background-color 0.2s ease-in-out;
+}
+
+/* Buttons */
+.view-btn,
+.edit-btn,
+.delete-btn {
+    padding: 6px 12px;
+    margin-right: 6px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background-color 0.2s ease-in-out, transform 0.1s;
+}
+
+.view-btn {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.view-btn:hover {
+    background-color: #0056b3;
+}
+
+.edit-btn {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.edit-btn:hover {
+    background-color: #e0a800;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.delete-btn:hover {
+    background-color: #b02a37;
+}
+
+.view-btn:active,
+.edit-btn:active,
+.delete-btn:active {
+    transform: scale(0.95);
+}
+
+/* Loader + Error */
+.loading,
+.error {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.loading {
+    color: #007bff;
+    font-weight: 500;
+}
+
+.error {
+    color: #dc3545;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .patient-table,
+    .patient-table thead,
+    .patient-table tbody,
+    .patient-table th,
+    .patient-table td,
+    .patient-table tr {
+        display: block;
+        width: 100%;
+    }
+
+    .patient-table thead {
+        display: none;
+    }
+
+    .patient-table tr {
+        margin-bottom: 16px;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        padding: 12px;
+        background: #fff;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .patient-table td {
+        border: none;
+        padding: 8px 0;
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+
+    .patient-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #374151;
+    }
+}
